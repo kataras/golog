@@ -119,7 +119,7 @@ jobs:
     # own. It does not know what `version:` below means, so that is the half
     # that goes stale silently. Check it when the action moves.
     - name: golangci-lint
-      uses: golangci/golangci-lint-action@v9
+      uses: golangci/golangci-lint-action@v10
       with:
         version: v2.15
 
